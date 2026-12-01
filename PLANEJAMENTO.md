@@ -63,5 +63,5 @@ Identificar → Mapear → Desenhar → Construir → Comercializar
 ## Publicaçêo
 
 - Repositório: `linnoff88-dev/fae-ai` (GitHub)
-- GitHub Pages: branch `main`, path `/` → `https://linnoff88-dev.github.io/
+- GitHub Pages: branch `main`, path `/` → `https://linnoff88-dev.github.io/arckhe-fae-ai/
 - Formato: padrêo visual ARCKHÉ AI (skill `formato-curso`)

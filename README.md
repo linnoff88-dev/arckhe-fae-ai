@@ -1,36 +1,32 @@
-# FormaêÂ§êÂ£o em AutomaêÂ§êÂ£o EstratêÂ©gica com IA
+[![arckhe-fae-ai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fae-ai/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Formação em Automação Estratégica com IA
 
+> **Curso público gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fae-ai).**
+> De **10 horas** para **10 segundos** — o diferencial não é saber mexer em ferramentas, é saber **o que construir**.
 
-> **Curso pêÂºblico gratuito do [ARCKHê AI](https://ARCKHê AI).**
-> De **10 horas** para **10 segundos** ê¢â¬â o diferencial nêÂ£o êÂ© saber mexer em ferramentas, êÂ© saber **o que construir**.
-
-Capacita o aluno a **identificar, desenhar e construir automaêÂ§êÂµes com IA que economizam tempo e têÂªm valor comercial**: transformar processos manuais demorados em automaêÂ§êÂµes rêÂ¡pidas, êÂºteis e vendêÂ¡veis.
+Capacita o aluno a **identificar, desenhar e construir automações com IA que economizam tempo e têm valor comercial**: transformar processos manuais demorados em automações rápidas, úteis e vendáveis.
 
 ## O ciclo
 
 ```
-Identificar ê¢â â Mapear ê¢â â Desenhar ê¢â â Construir ê¢â â Comercializar  (+ PrêÂ¡tica aplicada)
+Identificar → Mapear → Desenhar → Construir → Comercializar  (+ Prática aplicada)
 ```
 
 ## As 6 trilhas
 
-1. **T1 ê¢â¬â Fundamentos** ê°Å¸Â§Â­ ê¢â¬â mentalidade de automaêÂ§êÂ£o estratêÂ©gica, onde a IA cria valor, o mapa das 5 etapas.
-2. **T2 ê¢â¬â Auditoria & Mapeamento** ê°Å¸âÂ ê¢â¬â caêÂ§ar a tarefa de 10h, medir tempo/custo/ROI, diagramar as-is ê¢â â to-be.
-3. **T3 ê¢â¬â Desenho de SoluêÂ§êÂµes** ê°Å¸âÂ ê¢â¬â do processo ao blueprint, escolha de ferramentas e modelos, prompts e lêÂ³gica.
-4. **T4 ê¢â¬â ConstruêÂ§êÂ£o** ê°Å¸âºÂ ê¯Â¸Â ê¢â¬â setup, primeira automaêÂ§êÂ£o ponta a ponta, integraêÂ§êÂµes, confiabilidade.
-5. **T5 ê¢â¬â ComercializaêÂ§êÂ£o** ê°Å¸âÂ° ê¢â¬â empacotar, precificar, propor, entregar e escalar como serviêÂ§o.
-6. **T6 ê¢â¬â PrêÂ¡tica** ê°Å¸Â§Âª ê¢â¬â exercêÂ­cios prontos, biblioteca de prompts e skills reutilizêÂ¡veis.
+1. **T1 — Fundamentos** 🧭 — mentalidade de automação estratégica, onde a IA cria valor, o mapa das 5 etapas.
+2. **T2 — Auditoria & Mapeamento** 🔍 — caçar a tarefa de 10h, medir tempo/custo/ROI, diagramar as-is → to-be.
+3. **T3 — Desenho de Soluções** 📐 — do processo ao blueprint, escolha de ferramentas e modelos, prompts e lógica.
+4. **T4 — Construção** 🛠️ — setup, primeira automação ponta a ponta, integrações, confiabilidade.
+5. **T5 — Comercialização** 💰 — empacotar, precificar, propor, entregar e escalar como serviço.
+6. **T6 — Prática** 🧪 — exercícios prontos, biblioteca de prompts e skills reutilizáveis.
 
-**19 mêÂ³dulos êÂ· 6 trilhas êÂ· ê¢â°Â¥6 têÂ³picos por mêÂ³dulo.**
+**19 módulos · 6 trilhas · ≥6 tópicos por módulo.**
 
 ## Acesso
 
-- **Online:** https://linnoff88-dev.github.io/
+- **Online:** https://linnoff88-dev.github.io/arckhe-fae-ai/
 - **Local:** abra `index.html` no navegador.
 
 ## Estrutura
@@ -38,22 +34,15 @@ Identificar ê¢â â Mapear ê¢â â Desenhar ê¢â â C
 ```
 index.html              # Landing
 curso/trilhaN/index.html  # Index da trilha
-curso/trilhaN/modulo-N-M.html  # MêÂ³dulos
+curso/trilhaN/modulo-N-M.html  # Módulos
 ```
 
-ConstruêÂ­do no formato visual ARCKHê AI (dark/light, responsivo). êÂ© 2026 ARCKHê AI.
+Construído no formato visual ARCKHÉ AI (dark/light, responsivo). © 2026 ARCKHÉ AI.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/134-formacao-em-automacao-estrategica-com-ia/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-fae-ai/cursos/134-formacao-em-automacao-estrategica-com-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-fae-ai/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-fae-ai/cursos/)
+<!-- /arckhe-backlink:v1 -->
