@@ -42,7 +42,7 @@ Construído no formato visual ARCKHÉ AI (dark/light, responsivo). © 2026 ARCKH
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-fae-ai/cursos/134-formacao-em-automacao-estrategica-com-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-fae-ai/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-fae-ai/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-fae-ai/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-fae-ai/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-fae-ai/)
 <!-- /arckhe-backlink:v1 -->
