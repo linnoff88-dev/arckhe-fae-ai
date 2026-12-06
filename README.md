@@ -2,7 +2,7 @@
 
 # Formação em Automação Estratégica com IA
 
-> **Curso público gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fae-ai).**
+> **Curso público gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fae-ai/).**
 > De **10 horas** para **10 segundos** — o diferencial não é saber mexer em ferramentas, é saber **o que construir**.
 
 Capacita o aluno a **identificar, desenhar e construir automações com IA que economizam tempo e têm valor comercial**: transformar processos manuais demorados em automações rápidas, úteis e vendáveis.
